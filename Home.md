@@ -2,7 +2,8 @@
 ## Part 1: CPS
 1. Recursive to Iterative CPS Transformations
 * Write a CPS style iterative procedure append$, which is CPS-equivalent to append. 
-* Prove that append$ is CPS-equivalent to append. That is, for lists lst1 and lst2 and a continuation procedure cont, (append$ lst1 lst2 cont) = (cont (append lst1 lst2)).
+* Prove that append$ is CPS-equivalent to append. That is, for lists lst1 and lst2 and a continuation procedure cont, \
+(append$ lst1 lst2 cont) = (cont (append lst1 lst2)).
 Prove the claim by induction (on the length of the first list), and using the applicative-eval operational semantics.
 
 append method - 
@@ -36,7 +37,7 @@ The first item in the returned lazy list is the approximation according to 1/a×
 
 
 ## Part 3: Logic programing
-1. Unification - What is the result of the operations? \ 
+1. Unification - What is the result of the operations? \  
  Provide all the algorithm steps, explain in case of failure.
 
 * unify[t(s(s), G, s, p, t(K), s), t(s(G), G, s, p, t(K), U)] 
